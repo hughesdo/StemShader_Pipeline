@@ -1,0 +1,13 @@
+# PAZe Stem Shader
+# Install torch + torchaudio matching your CUDA from https://pytorch.org first, e.g.:
+#   pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu118
+demucs>=4.0.1
+torch>=2.0
+torchaudio>=2.0
+numpy>=1.23
+scipy>=1.9
+soundfile>=0.12
+pillow>=9.0
+moderngl>=5.8          # headless GL rendering of the sprite shaders
+glfw>=2.5              # fallback GL context if standalone context is unavailable
+# ffmpeg must be installed and on PATH (sprite FFV1 intermediates + final mux)

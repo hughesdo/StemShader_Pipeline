@@ -1,0 +1,33 @@
+# ── Python ───────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# ── Logs ─────────────────────────────────────────────────────────────
+*.log
+
+# ── Editor / local tooling ───────────────────────────────────────────
+.claude/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local convenience launcher (not part of the pipeline)
+yolo.bat
+
+# ── Audio inputs — drop your own songs here; not tracked ─────────────
+/Audio_Input/*
+!/Audio_Input/.gitkeep
+
+# ── Generated renders — keep the folder, ignore everything inside ────
+/Output/*
+!/Output/.gitkeep
